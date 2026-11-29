@@ -1,6 +1,6 @@
 # İMAJNest
 
-**Son sürüm:** 2026.11.29.1546 (29.11.2026)
+**Son sürüm:** 2026.11.29.1724 (29.11.2026)
 
 **[⬇ İMAJNest'i indir](https://github.com/AliYldz01/imajnest-kurulum/releases/latest/download/IMAJNest_Kurulum.exe)** · [İndirme sayfası](https://aliyldz01.github.io/imajnest-kurulum/)
 
@@ -12,8 +12,5 @@ Windows 10/11 (64 bit). Kurulum imzasız olduğu için Windows "bilgisayarınız
 
 ## Bu sürümde
 
-• Yeni: İngilizce ve Rusça arayüz. Ana ekranın başlık çubuğundaki TR
-• EN
-• RU düğmeleriyle tek tıkla dil değişir; seçim hatırlanır, varsayılan Türkçe
-• Teklif, sac raporu, etiket ve CSV çıktıları seçilen dilde hazırlanır
-• Uzun çevirilerde düğme ve tablo başlıkları kendiliğinden genişler
+• Yeni: Uygulama eğitimi. İlk açılışta sorulur; örnek parçalarla DXF eklemeden kesim dosyası almaya kadar her adımı ekrandaki düğmeleri okla göstererek anlatır (Türkçe, English, Русский)
+• Eğitim istenildiğinde Yardım → Eğitimi başlat ile yeniden açılır
