@@ -8,7 +8,7 @@ Windows 10/11 (64 bit). Kurulum imzasız olduğu için Windows "bilgisayarınız
 
 ## Deneme sürümü ve lisans
 
-Ücretsiz deneme süresi talep etmek, lisans satın almak veya fiyat bilgisi almak için **Murat Yıldız** ile iletişime geçin: **[0532 574 04 33](tel:+905325740433)** (telefon) · **[WhatsApp](https://wa.me/905325740433)**
+Ücretsiz deneme süresi talep etmek, lisans satın almak veya fiyat bilgisi almak için **İMAJNest lisans** ile iletişime geçin: **[0507 133 51 91](tel:+905071335191)** (telefon) · **[WhatsApp](https://wa.me/905071335191)**
 
 ## Bu sürümde
 
