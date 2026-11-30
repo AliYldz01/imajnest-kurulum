@@ -1,6 +1,6 @@
 # İMAJNest
 
-**Son sürüm:** 2026.11.30.1119 (30.11.2026)
+**Son sürüm:** 2026.11.30.1345 (30.11.2026)
 
 **[⬇ İMAJNest'i indir](https://github.com/AliYldz01/imajnest-kurulum/releases/latest/download/IMAJNest_Kurulum.exe)** · [İndirme sayfası](https://aliyldz01.github.io/imajnest-kurulum/)
 
@@ -12,5 +12,6 @@ Windows 10/11 (64 bit). Kurulum imzasız olduğu için Windows "bilgisayarınız
 
 ## Bu sürümde
 
-• Düzeltme: çok noktalı eğri (SPLINE) içeren bazı DXF dosyaları eklenirken alınan "cannot be greater than 6000" hatası giderildi
-• DXF içinde okunamayan tek bir nesne artık dosyanın tamamını engellemez; o nesne atlanır ve uyarı verilir
+• Karmaşık eğrili (spline) DXF parçalarında yerleşim, düşük sistemli bilgisayarlarda da kat kat hızlı tamamlanır
+• Yerleşim sürerken üstteki sayaç artık '0 sn kaldı'da takılı kalmaz; ilk yerleşim ilerlemesi (parça sayısı) gösterilir
+• İyileştirme süresi aşılırsa yerleşim güvenli şekilde sonlandırılır ve en iyi sonuç kullanılır
