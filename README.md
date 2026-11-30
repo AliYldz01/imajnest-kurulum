@@ -1,6 +1,6 @@
 # İMAJNest
 
-**Son sürüm:** 2026.11.30.1345 (30.11.2026)
+**Son sürüm:** 2026.11.30.1648 (30.11.2026)
 
 **[⬇ İMAJNest'i indir](https://github.com/AliYldz01/imajnest-kurulum/releases/latest/download/IMAJNest_Kurulum.exe)** · [İndirme sayfası](https://aliyldz01.github.io/imajnest-kurulum/)
 
@@ -12,6 +12,5 @@ Windows 10/11 (64 bit). Kurulum imzasız olduğu için Windows "bilgisayarınız
 
 ## Bu sürümde
 
-• Karmaşık eğrili (spline) DXF parçalarında yerleşim, düşük sistemli bilgisayarlarda da kat kat hızlı tamamlanır
-• Yerleşim sürerken üstteki sayaç artık '0 sn kaldı'da takılı kalmaz; ilk yerleşim ilerlemesi (parça sayısı) gösterilir
-• İyileştirme süresi aşılırsa yerleşim güvenli şekilde sonlandırılır ve en iyi sonuç kullanılır
+• Yazı ve logo gibi yoğun eğrili parçalarda yerleşim daha sıkı: parçalar birbirinin girintilerine daha iyi oturur, daha az sac kullanılır
+• Karmaşık işlerde ilk yerleşim daha hızlı tamamlanır
