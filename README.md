@@ -1,6 +1,6 @@
 # İMAJNest
 
-**Son sürüm:** 2026.11.30.2352 (30.11.2026)
+**Son sürüm:** 2026.12.1.0352 (01.12.2026)
 
 **[⬇ İMAJNest'i indir](https://github.com/AliYldz01/imajnest-kurulum/releases/latest/download/IMAJNest_Kurulum.exe)** · [İndirme sayfası](https://aliyldz01.github.io/imajnest-kurulum/)
 
@@ -12,6 +12,7 @@ Windows 10/11 (64 bit). Kurulum imzasız olduğu için Windows "bilgisayarınız
 
 ## Bu sürümde
 
-• Nesting iyileştirmesi artık ara sacları da kullanıyor: son sacdaki parçalar boş alanı olan saclara taşınıyor, gerekirse son sac tamamen boşaltılıyor
-• İyileştirme süresi daha verimli: işe yaramayan baştan yerleşim denemeleri kaldırıldı
-• Uzun süre daha iyi sonuç bulunamazsa iyileştirme süre dolmadan bitiyor
+• Nesting iyileştirmesi daha akıllı: her işte en çok kazandıran yöntemlere odaklanır
+• Orta saclar da sıkıştırılır, son sacdaki parçalar açılan boşluklara taşınır
+• İyileştirme daha hızlı: döndürülmüş parçaların hesapları yeniden kullanılır
+• İyileştirme sırasında durum yazısında iyileşme sayısı, sac sayısındaki düşüş ve son iyileşme zamanı görünür
