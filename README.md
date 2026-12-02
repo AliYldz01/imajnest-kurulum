@@ -1,6 +1,6 @@
 # İMAJNest
 
-**Son sürüm:** 2026.12.2.1831 (02.12.2026)
+**Son sürüm:** 2026.12.2.2002 (02.12.2026)
 
 **[⬇ İMAJNest'i indir](https://github.com/AliYldz01/imajnest-kurulum/releases/latest/download/IMAJNest_Kurulum.exe)** · [İndirme sayfası](https://aliyldz01.github.io/imajnest-kurulum/)
 
@@ -12,5 +12,6 @@ Windows 10/11 (64 bit). Kurulum imzasız olduğu için Windows "bilgisayarınız
 
 ## Bu sürümde
 
-• 8 Core erken durmuyor: daha sabırlı kendi durma kuralı
-• 8 Core bilgisayarın tüm çekirdeklerini kullanır
+• Sistem güncellemesi
+• Yazılım iyileştirmeleri
+• Hata düzeltmeleri
