@@ -1,6 +1,6 @@
 # İMAJNest
 
-**Son sürüm:** 2026.12.27.0118 (27.12.2026)
+**Son sürüm:** 2026.12.31.1740 (31.12.2026)
 
 **[⬇ İMAJNest'i indir](https://github.com/AliYldz01/imajnest-kurulum/releases/latest/download/IMAJNest_Kurulum.exe)** · [İndirme sayfası](https://aliyldz01.github.io/imajnest-kurulum/)
 
